@@ -12,7 +12,6 @@ fn main() {
 
     let rate: i32;
 
-    
     if usage > 200 {
         rate = 30;
     } else if usage > 100 {
@@ -23,7 +22,6 @@ fn main() {
 
     let total_bill = usage * rate;
 
-    
     println!("Energy Consumption: {} kWh", usage);
     println!("Rate per kWh: ₦{}", rate);
     println!("Total Bill: ₦{}", total_bill);
