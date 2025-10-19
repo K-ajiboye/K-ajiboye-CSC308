@@ -1,4 +1,5 @@
 fn main() {
+<<<<<<< HEAD
     println!("Welcome to Smart Café!");
     let bill_amount: f64 = 12000.0; 
     let mut discount: f64 = 0.0;    
@@ -15,4 +16,15 @@ fn main() {
     println!("Original Bill: ₦{}", bill_amount);
     println!("Discount: {}%", discount * 100.0);
     println!("Final Bill after discount: ₦{}", final_amount);
+=======
+    // classwork 1
+    println!("Hello, world!");
+
+    let celsius = 30.0;
+    let converted = (celsius * 9.0/5.0) + 32.0;
+
+    println!("temperature in celsius is: {} " , celsius);
+    println!("converted temperature to fahrenheit: {}", converted);
+
+>>>>>>> e6ab28d (my second commit)
 }
